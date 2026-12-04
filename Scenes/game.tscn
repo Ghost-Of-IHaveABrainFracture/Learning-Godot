@@ -218,6 +218,7 @@ layer_0/tile_data = PackedInt32Array(65535, 0, 0, 0, 0, 0, 1, 0, 0, 2, 0, 0, -65
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=21979060]
 zoom = Vector2(4, 4)
+limit_bottom = 85
 position_smoothing_enabled = true
 
 [node name="AnimatableBody2D" parent="." unique_id=969114489 instance=ExtResource("3_wrm1d")]
