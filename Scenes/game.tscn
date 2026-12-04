@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://crhthtcf3tcv" path="res://Assets/sprites/world_tileset.png" id="2_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://bjkv7hlxkwuga" path="res://Scenes/moving platform.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://d7vpybfogmg0" path="res://Scenes/coin.tscn" id="4_3dryh"]
+[ext_resource type="PackedScene" uid="uid://dhb045gylq2jh" path="res://Scenes/Killzone.tscn" id="5_wowpa"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wrm1d"]
 texture = ExtResource("2_qxrlw")
@@ -206,6 +207,8 @@ _data = {
 &"new_animation": SubResource("Animation_3dryh")
 }
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yejvx"]
+
 [node name="Game" type="Node2D" unique_id=151836523]
 
 [node name="TileMap" type="TileMap" parent="." unique_id=462658813]
@@ -249,3 +252,12 @@ position = Vector2(780, -35)
 
 [node name="coin6" parent="." unique_id=1777697559 instance=ExtResource("4_3dryh")]
 position = Vector2(904, -7)
+
+[node name="coin7" parent="." unique_id=2129101477 instance=ExtResource("4_3dryh")]
+position = Vector2(777, 4)
+
+[node name="Area2D" parent="." unique_id=2091381666 instance=ExtResource("5_wowpa")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=724444135]
+position = Vector2(258, 81)
+shape = SubResource("WorldBoundaryShape2D_yejvx")

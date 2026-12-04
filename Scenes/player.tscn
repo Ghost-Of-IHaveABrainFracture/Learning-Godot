@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dc5n0rbnx5as5"]
 
 [ext_resource type="Texture2D" uid="uid://cltjuka6esm0l" path="res://Assets/sprites/knight.png" id="1_4flbx"]
-[ext_resource type="Script" uid="uid://bifi0js3ynpwe" path="res://Scripts/Movement.gd" id="1_cvnsp"]
+[ext_resource type="Script" uid="uid://chbfdaodoekpc" path="res://Scripts/player.gd" id="1_cvnsp"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
 atlas = ExtResource("1_4flbx")
@@ -45,6 +45,7 @@ height = 14.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=564230513]
 z_index = 5
+collision_layer = 2
 script = ExtResource("1_cvnsp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=622108308]
